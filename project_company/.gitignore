@@ -1,0 +1,51 @@
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Python & test artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# LLM cache & local runs
+.llm_cache/
+runs/
+
+# AI agents & local agent metadata
+.claude/
+.agent-work/
+.agents/
+.codex/
+.cursor/
+.cursorrules
+.windsurf/
+.aider*
+.opencode/
+.gemini/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.mcp.json
+
+# Editors & OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.log
+*.tmp

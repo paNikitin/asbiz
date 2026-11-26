@@ -87,3 +87,16 @@ python -m desk.bench --n 30
 
 Домашнее задание: [дз_2.md](дз_2.md).
 
+### Проект «Компания под управлением агентов» (Л11–Л14)
+
+Командный проект для групп по 2–3 человека лежит в каталоге
+[project_company/](project_company/README.md). Внутри базовый код с занятия
+(реестр инструментов, политика согласования, цикл дня и 19 тестов) и папки с
+заданиями для четырёх вариантов:
+
+- Вариант 1 (`unreliable_info`): [project_company/variants/variant_1_unreliable_info/](project_company/variants/variant_1_unreliable_info/README.md)
+- Вариант 2 (`supply_crisis`): [project_company/variants/variant_2_supply_crisis/](project_company/variants/variant_2_supply_crisis/README.md)
+- Вариант 3 (`perishable`): [project_company/variants/variant_3_perishable/](project_company/variants/variant_3_perishable/README.md)
+- Вариант 4 (`budget_memory`): [project_company/variants/variant_4_budget_memory/](project_company/variants/variant_4_budget_memory/README.md)
+
+
