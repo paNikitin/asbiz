@@ -33,7 +33,7 @@ runs/
 .aider*
 .opencode/
 .gemini/
-CLAUDE.md
+!/CLAUDE.md
 CLAUDE.local.md
 AGENTS.md
 GEMINI.md
